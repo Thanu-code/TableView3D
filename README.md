@@ -80,13 +80,13 @@ On first startup, the backend seeds sample restaurants, tables, and application 
 ## Screenshots
 
 ### Home Page
-![Home page](screenshot/HomePage.png)
+![Home page](screenshot/Home%20Page.png)
 
 ### 3D Floor Plan
-![3D floor plan](screenshot/3DFloorPlan.png)
+![3D floor plan](screenshot/3D%20Floor%20plan.png)
 
-### Reservation
-![Reservation page](screenshot/BookTable.png)
+### Book Table
+![Book table](screenshot/Book%20Table.png)
 
 ## Features
 

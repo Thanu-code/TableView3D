@@ -76,3 +76,22 @@ On first startup, the backend seeds sample restaurants, tables, and application 
 - Apply EF Core migrations to the production database before starting the API.
 - The Vite proxy is for local development only. The frontend currently makes relative `/api` requests; when hosting it separately from the API, configure a production API URL, CORS, and cookie credentials.
 - Password reset currently uses a console-based email service. Configure a real email provider before relying on password reset in production.
+
+## Screenshots
+
+### Home Page
+![Home page](screenshot/HomePage.png)
+
+### 3D Floor Plan
+![3D floor plan](screenshot/3DFloorPlan.png)
+
+### Reservation
+![Reservation page](screenshot/BookTable.png)
+
+## Features
+
+- Multiple restaurants, each with its own interactive 3D floor plan
+- Table-level booking with live availability
+- Double-booking prevention using PostgreSQL exclusion constraints, even for concurrent requests
+- Role-based access for customers, restaurant owners and admins
+- 3D tables and restaurant environments modelled in Blender
